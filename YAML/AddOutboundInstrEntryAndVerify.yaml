@@ -1,0 +1,414 @@
+swagger: '2.0'
+info:
+  title: Finacle API
+  description: Explore your bank
+  version: '1.0'
+schemes:
+  - https
+basePath: /finbranch/FIP
+produces:
+  - application/json
+consumes:
+  - application/json
+paths:
+  '/V1.0/banks/{BANKID}/AddOutboundInstrEntryAndVerify':  
+    post:
+      description: > 
+        Add Outbound Instrument Entry And Verify
+      parameters:
+        - name: REQUESTUUID
+          in: header
+          description: Unique id for the request
+          required: true
+          type: string
+          maxLength: 36
+        - name: ACCESSTOKEN
+          in: header
+          description: Unique token to access the API
+          required: true
+          type: string
+          maxLength: 1000
+        - name: GLOBALUUID
+          in: header
+          description: Global uuid for the request
+          required: true
+          type: string
+          maxLength: 36
+        - name: BUSINESSCHANNELID
+          in: header
+          description: Channel id registered with Finacle
+          required: true
+          type: string
+          maxLength: 20
+        - name: BANKID
+          in: path
+          description: Bank identifier
+          required: true
+          type: string
+          maxLength: 8
+        - name: USERID
+          in: header
+          description: User id with which request gets executed
+          required: true
+          type: string
+          maxLength: 15
+        - name: req
+          in: body
+          description: Input for body parameter reference
+          required: true
+          schema:
+            $ref: '#/definitions/AddOutboundInstrEntryAndVerifyRq'
+      tags:
+        - AddOutboundInstrEntryAndVerify
+      responses:
+         '200':
+           description: Successful response
+           schema:
+             $ref: '#/definitions/AddOutboundInstrEntryAndVerify_V1.0RespDtls'
+         '422':
+           description: Business Error
+           schema:
+             $ref: '#/definitions/ErrDtlsStruct'
+         '500':
+           description: System Error
+           schema:
+             $ref: '#/definitions/ErrDtlsStruct'
+definitions:
+  Metadata:
+    properties:
+      REQUESTUUID:
+        type: string
+        description: Unique identifier for the request
+      GLOBALUUID:
+        type: string
+        description: Identifier to group set of requests
+      contexturl:
+        type: string
+        description: The context url provides the metadata url of the current entity
+  Errordata:
+    properties:
+            errorcode:
+              type: string
+              description: unique code representing the error 
+            errordesc:
+              type: string
+              description: Short description on the error occurred
+  ErrDtlsStruct:
+    type: object
+    properties:
+      meta:
+        $ref: '#/definitions/Metadata'
+      errorDetails:
+        type: array
+        items:
+          type: object
+          $ref: '#/definitions/Errordata' 
+  instrGeneralDtls:
+    type: object
+    properties:
+                origReqExecDate:
+                  type: string
+                  format: date-time
+                  description: origReqExecDate
+  creditAmt:
+    type: object
+    properties:
+                amountValue:
+                  type: number
+                  format: double
+                  description: Amount value.
+                currencyCode:
+                  type: string
+                  maxLength: 3
+                  description: Amount currency code.
+  instructedAmt:
+    type: object
+    properties:
+                amountValue:
+                  type: number
+                  format: double
+                  description: Amount value.
+                currencyCode:
+                  type: string
+                  maxLength: 3
+                  description: Amount currency code.
+    required:
+      - amountValue
+  instrmntDet:
+    type: object
+    properties:
+                instrmntNum:
+                  type: string
+                  maxLength: 16
+                  description: instrmntNum
+                instrmntDate:
+                  type: string
+                  format: date-time
+                  description: Instrument Date
+    required:
+      - instrmntNum
+  pymtInstrDtls:
+    type: object
+    properties:
+                instructedCrncy:
+                  type: string
+                  maxLength: 3
+                  description: Instructed currency
+                instructedAmt:
+                  $ref: '#/definitions/instructedAmt'
+                  description: Amount Details.
+                instrmntDet:
+                  $ref: '#/definitions/instrmntDet'
+                  description: Instrument details
+    required:
+      - instructedCrncy
+      - instructedAmt
+      - instrmntDet
+  instrGenDtls:
+    type: object
+    properties:
+                pymtInstrDtls:
+                  $ref: '#/definitions/pymtInstrDtls'
+                  description: payment instrument details
+                debtorAcctId:
+                  type: string
+                  maxLength: 35
+                  description: Debtor account ID
+                creditorAcctId:
+                  type: string
+                  maxLength: 35
+                  description: creditor account Id
+                CrNetworkIdentifier:
+                  type: string
+                  maxLength: 12
+                  description: Creditor bank identifier code
+                DrNetworkIdentifier:
+                  type: string
+                  maxLength: 12
+                  description: Debitor bank identifier code
+    required:
+      - pymtInstrDtls
+      - creditorAcctId
+  cfaDetails:
+    type: object
+    properties:
+                redepositedInstr:
+                  type: string
+                  maxLength: 1
+                  description: Field to indicate whether the instrument is re-deposited or not
+                endorsedInstr:
+                  type: string
+                  maxLength: 1
+                  description: Field to indicate whether the instrument is endorsed to party other than original payee
+                doubtInCollectability:
+                  type: string
+                  maxLength: 1
+                  description: This field will be used to specify whether the bank believes there is cause to doubt the collectability of an  instrument
+                emergencyCondition:
+                  type: string
+                  maxLength: 1
+                  description: This field will be used to specify whether there are any emergency Condition that are likely to affect Check Funds Availability
+    required:
+      - redepositedInstr
+      - endorsedInstr
+      - emergencyCondition
+  instrGeneralDtlsLL:
+      type: array
+      items:
+        type: object
+        properties:
+                creditCrncy:
+                  type: string
+                  maxLength: 3
+                  description: Credit Currency
+                creditAmt:
+                  $ref: '#/definitions/creditAmt'
+                  description: Amount Details.
+                instrGenDtls:
+                  $ref: '#/definitions/instrGenDtls'
+                  description: Instrument general details
+                cfaDetails:
+                  $ref: '#/definitions/cfaDetails'
+                  description: cfaDetails
+        required:
+        - instrGenDtls
+        - cfaDetails
+  instrSetDtlsLL:
+      type: array
+      items:
+        type: object
+        properties:
+                instrGeneralDtls:
+                  $ref: '#/definitions/instrGeneralDtls'
+                  description: Instrument general details
+                instrGeneralDtlsLL:
+                  $ref: '#/definitions/instrGeneralDtlsLL'
+                  description: Instrument general details LL
+  CriteriaDtls:
+    type: object
+    properties:
+                dataEntryPrefFlag:
+                  type: string
+                  maxLength: 1
+                  description: MULTIPLE_INSTRUMENTS_SINGLE_ACCT - M, SINGLE_INSTRUMENT_MULTIPLE_ACCTS - S, SINGLE_INSTRUMENT_SINGLE_ACCT - N
+                reqExecDate:
+                  type: string
+                  format: date-time
+                  description: OrigReqExecDate
+                PaysysId:
+                  type: string
+                  maxLength: 5
+                  description: Paysys Id
+                LocationId:
+                  type: string
+                  maxLength: 8
+                  description: LocationId
+    required:
+      - dataEntryPrefFlag
+  AddOutboundInstrEntryAndVerifyRq:
+    type: object
+    properties:
+      AddOutboundInstrEntryAndVerifyRq:
+        type: object
+        properties:
+                instrSetDtlsLL:
+                  $ref: '#/definitions/instrSetDtlsLL'
+                  description: Instrument general details
+                CriteriaDtls:
+                  $ref: '#/definitions/CriteriaDtls'
+                TransitKey:
+                  type: string
+                  maxLength: 15
+                  description: TransitKey
+                SecurityCode:
+                  type: string
+                  maxLength: 15
+                  description: SecurityCode
+                SecurityFolio:
+                  type: string
+                  maxLength: 15
+                  description: SecurityFolio
+                BranchId:
+                  type: string
+                  maxLength: 15
+                  description: BranchId
+                Terminal:
+                  type: string
+                  maxLength: 15
+                  description: Terminal
+                User:
+                  type: string
+                  maxLength: 15
+                  description: User
+                FreeText1:
+                  type: string
+                  maxLength: 15
+                  description: FreeText1
+                FreeText2:
+                  type: string
+                  maxLength: 15
+                  description: FreeText2
+                FreeText3:
+                  type: string
+                  maxLength: 15
+                  description: FreeText3
+                FreeText4:
+                  type: string
+                  maxLength: 15
+                  description: FreeText4
+                FreeText5:
+                  type: string
+                  maxLength: 15
+                  description: FreeText5
+                FreeText6:
+                  type: string
+                  maxLength: 15
+                  description: FreeText6
+                FreeText7:
+                  type: string
+                  maxLength: 15
+                  description: FreeText7
+                FreeText8:
+                  type: string
+                  maxLength: 15
+                  description: FreeText8
+                FreeText9:
+                  type: string
+                  maxLength: 15
+                  description: FreeText9
+                FreeText10:
+                  type: string
+                  maxLength: 15
+                  description: FreeText10
+  AddOutboundInstrEntryAndVerify_V1.0RespDtls:        
+    type: object
+    properties:
+      meta:
+        $ref: '#/definitions/Metadata'
+      data:
+        $ref: '#/definitions/AddOutboundInstrEntryAndVerify_V1.0Rs'    
+  AddOutboundInstrEntryAndVerify_V1.0Rs:
+    type: object
+    properties:
+            AddOutboundInstrEntryAndVerifyRs:
+              $ref: '#/definitions/AddOutboundInstrEntryAndVerifyRs'
+              description: AddOutboundInstrEntryAndVerifyRs
+  PymtEntryInstrGenDtls:
+    type: object
+    properties:  
+            pymntEntrySrlNum:
+              type: string
+              maxLength: 12
+              description: Payment entry serial number
+  pymtEntryInstrGeneralDtls:
+    type: object
+    properties:  
+            PymtEntryInstrGenDtls:
+              $ref: '#/definitions/PymtEntryInstrGenDtls'
+              description: Instrument general details
+  pymtInstrGeneralDtls:
+    type: object
+    properties:  
+            pymtEntrySrlNum:
+              type: string
+              maxLength: 12
+              description: Payment entry serial number for LL
+  pymtInstrGeneralDtlsLL:
+    type: object
+    properties:  
+            pymtInstrGeneralDtls:
+              $ref: '#/definitions/pymtInstrGeneralDtls'
+              description: Instrument general details
+            pymtGenSerialNum:
+              type: string
+              maxLength: 12
+              description: general details LL serial num
+  pymtSrlNumLL:
+    type: object
+    properties:  
+      pymtInstrGeneralDtlsLL:
+        type: array
+        items:
+          type: object
+          properties:
+            pymtEntryInstrGeneralDtls:
+              $ref: '#/definitions/pymtEntryInstrGeneralDtls'
+              description: Instrument general details
+            pymtInstrGeneralDtlsLL:
+              $ref: '#/definitions/pymtInstrGeneralDtlsLL'
+              description: Instrument general details LL
+            pymtSerialNum:
+              type: string
+              maxLength: 12
+              description: outLL serial num
+  AddOutboundInstrEntryAndVerifyRs:
+    type: object
+    properties:  
+      pymtSrlNumLL:
+        type: array
+        items:
+          type: object
+          properties:
+            pymtSrlNumLL:
+              $ref: '#/definitions/pymtSrlNumLL'
+              description: Instrument general details             

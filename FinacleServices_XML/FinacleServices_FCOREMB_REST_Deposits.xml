@@ -1,0 +1,297 @@
+<FinacleService>
+	<FinacleServiceMap requestType="StopChkAdd_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.StopChkAddFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.StopChkAddReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.StopChkAddRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="FreezeAcctsInq_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.FreezeAcctsInqFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.FreezeAcctsInqReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.FreezeAcctsInqRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="XferTrnRev_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.XferTrnRevFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.XferTrnRevReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.XferTrnRevRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="AcctFreezeAdd_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.AcctFreezeAddFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AcctFreezeAddReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AcctFreezeAddRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="AcctUnFreezeAdd_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.AcctUnFreezeAddFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AcctUnFreezeAddReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AcctUnFreezeAddRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="XferTrnAdd_V1.0" version="V1.0">
+              <ServiceProvider>com.infosys.ci.ons.srvprov.XferTrnAddFinacleHostSrvProv</ServiceProvider>
+              <Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+                     <RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.XferTrnAddReq_JSON_FIVO</RequestRuleSet>
+                     <ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.XferTrnAddRes_FIVO_JSON</ResponseRuleSet>
+              </Ruleset>
+       </FinacleServiceMap>
+	<FinacleServiceMap requestType="DeDuplicationInq_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.crmdc.srvprov.DeDuplicationInqFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.crm.crm.ruleset.v1_0.DeDuplicationInqReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.crm.crm.ruleset.v1_0.DeDuplicationInqRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+
+	<FinacleServiceMap requestType="FetchSchedTranRest_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.FetchSchedTranFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.FetchSchedTranRestReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.FetchSchedTranRestRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="CAAcctAdd_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.sbcaccod.srvprov.CAAcctAddFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.CAAcctAddReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.CAAcctAddRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="CustAcctDtlsInqRest_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.CustAcctDtlsInqFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.CustAcctDtlsInqRestReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.CustAcctDtlsInqRestRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="getLoanAcctDetails_V2.0" version="V2.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.LoanAcctInqFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.loans.ruleset.v2_0.getLoanAcctDetailsReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.loans.ruleset.v2_0.getLoanAcctDetailsRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="GetLastNTransactionsRest_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.cibancsconnect.accounts.srvprov.GetLastNTransactionsFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.GetLastNTransactionsRestReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.GetLastNTransactionsRestRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="AcctStatusInq_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.AcctInqFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AcctStatusInqReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AcctStatusInqRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="AcctInq_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.AcctInqFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AcctInqReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AcctInqRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+        <FinacleServiceMap requestType="modifyLimitNode_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.ModifyLimitNodeFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.loans.ruleset.v1_0.modifyLimitNodeReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.loans.ruleset.v1_0.modifyLimitNodeRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+        <FinacleServiceMap requestType="addLimitNode_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.AddLimitNodeFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.loans.ruleset.v1_0.AddLimitNodeReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.loans.ruleset.v1_0.AddLimitNodeRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="AcctTrnInq_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.AcctTrnInqFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AcctTrnInqReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AcctTrnInqRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+        <FinacleServiceMap requestType="CAAcctAdd_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.sbcaccod.srvprov.CAAcctAddFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.CAAcctAddReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.CAAcctAddRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+        <FinacleServiceMap requestType="BalInq_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.BalInqFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.BalInqReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.BalInqRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="AcctLienAdd_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.AcctLienAddFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AcctLienAddReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AcctLienAddRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="AcctLienMod_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.AcctLienModFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AcctLienModReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AcctLienModRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="LMTBStructureAdd_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.LMTBStructureAddFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.LMTBStructureAddReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.LMTBStructureAddRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="LMTBStructureDel_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.LMTBStructureDelFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.LMTBStructureDelReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.LMTBStructureDelRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="LMTBStructureMod_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.LMTBStructureModFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.LMTBStructureModReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.LMTBStructureModRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="LMTBStructureInq_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.LMTBStructureInqFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.LMTBStructureInqReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.LMTBStructureInqRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+		<FinacleServiceMap requestType="PosPayCustAdd_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.PosPayCustAddFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.PosPayCustAddReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.PosPayCustAddRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="PosPayCustInq_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.PosPayCustInqFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.PosPayCustInqReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.PosPayCustInqRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="PosPayCustMod_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.PosPayCustModFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.PosPayCustModReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.PosPayCustModRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="PosPayRecAdd_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.PosPayRecAddFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.PosPayRecAddReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.PosPayRecAddRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="PosPayRecDecUpdate_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.PosPayRecDecUpdateFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.PosPayRecDecUpdateReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.PosPayRecDecUpdateRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="PosPayRecInq_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.PosPayRecInqFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.PosPayRecInqReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.PosPayRecInqRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="PosPayRecMod_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.PosPayRecModFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.PosPayRecModReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.PosPayRecModRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+        <FinacleServiceMap requestType="AddCardDetails_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.AddCardDetailsFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AddCardDetailsReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AddCardDetailsRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+        <FinacleServiceMap requestType="ModCardDetails_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.ModCardDetailsFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.ModCardDetailsReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.ModCardDetailsRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="CardDtlsInq_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.CardDtlsInqFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.CardDtlsInqReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.CardDtlsInqRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="CustAcctDtlsInq_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.CustAcctDtlsInqFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.CustAcctDtlsInqReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.CustAcctDtlsInqRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="AddOutboundInstrEntryAndVerify_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.AddOutboundInstrEntryAndVerifyFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AddOutboundInstrEntryAndVerifyReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.AddOutboundInstrEntryAndVerifyRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="OperAcctClose_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.srvprov.OperAcctCloseFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.OperAcctCloseReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.OperAcctCloseRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="TUAcctAdd_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.termdeposit.srvprov.TUAcctAddFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.TUAcctAddReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.TUAcctAddRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="DepAcctClose_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.termdeposit.srvprov.DepAcctCloseFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.DepAcctCloseReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.DepAcctCloseRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="fetchEffIntRateForDepAcct_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.termdeposit.srvprov.FetchEffIntRateForDepAcctFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.fetchEffIntRateForDepAcctReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.fetchEffIntRateForDepAcctRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+	<FinacleServiceMap requestType="modelDeposit_V1.0" version="V1.0">
+		<ServiceProvider>com.infosys.ci.ons.termdeposit.srvprov.ModelDepositFinacleHostSrvProv</ServiceProvider>
+		<Ruleset msgType="JSON" msgSubType="FINACLEJSON">
+			<RequestRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.modelDepositReq_JSON_FIVO</RequestRuleSet>
+			<ResponseRuleSet>com.infosys.ci.rest.core.deposits.ruleset.v1_0.modelDepositRes_FIVO_JSON</ResponseRuleSet>
+		</Ruleset>
+	</FinacleServiceMap>
+</FinacleService>
